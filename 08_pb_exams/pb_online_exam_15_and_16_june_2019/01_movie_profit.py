@@ -1,4 +1,3 @@
-# 2
 movie_name = input()
 days = int(input())
 tickets = int(input())
