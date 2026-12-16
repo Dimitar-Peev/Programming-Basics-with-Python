@@ -1,4 +1,3 @@
-# 3
 minutes = int(input())
 walks = int(input())
 calories = int(input())
